@@ -1,5 +1,5 @@
 # 💫 About Me:
-Computer Science undergraduate with hands-on experience in data cleaning, visualization, and hypothesis testing using Python and R. Skilled in Python, Java, PHP, and web development (HTML/CSS). Strong problem-solving and troubleshooting skills, Highly organized, adaptable, and eager to apply both technical knowledge and teamwork abilities in junior data science/analytics roles and internships.
+I'm Marwa, a Computer Science student (Data Science minor). I build machine learning and software systems, from intrusion detection and reinforcement learning to sensor-based lab automation. I work in Python, R, SQL, JavaScript and TypeScript, using TensorFlow, scikit-learn, React and Node.js.
 
 
 ## 🌐 Socials:
